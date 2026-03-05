@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ClinicFlow 🏥
+
+**Patient intake + waitlist intelligence for independent medical clinics.**
+
+Empty appointment slots cost independent clinics $200–500/hour. ClinicFlow fills them automatically.
+
+## What It Does
+
+### Smart Intake Forms
+- Patients complete digital intake forms before arrival (phone, tablet, or desktop)
+- Insurance verification, symptoms, medications, consent — all captured in advance
+- HIPAA compliant, encrypted, no paper
+
+### Waitlist Intelligence
+- AI ranks waitlist patients by urgency, wait time, preference fit, and no-show history
+- When a cancellation hits, ClinicFlow auto-texts the best-fit patient
+- One-tap SMS confirmation fills the slot in under 4 minutes
+
+### No-Show Analytics
+- Per-patient no-show risk scores
+- Predict cancellations 48hrs out
+- Monthly revenue recovery reports
+
+## Pages
+
+| Route | Description |
+|-------|-------------|
+| `/` | Marketing landing page |
+| `/demo` | Interactive clinic dashboard demo |
+| `/intake` | Patient intake form (3-step) |
+| `/waitlist` | Waitlist management with AI ranking |
+
+## Tech Stack
+
+- **Framework:** Next.js 14 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Deployment:** Vercel
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# Open http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deploy
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+vercel --prod
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Pricing
 
-## Learn More
+| Plan | Price | Providers |
+|------|-------|-----------|
+| Starter | $49/mo | 1 |
+| Growth | $99/mo | Up to 5 |
+| Practice | $249/mo | Unlimited |
 
-To learn more about Next.js, take a look at the following resources:
+All plans include a 30-day free trial.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by [Henry the Great](https://henry-the-great.com) 🗿 · March 2026
